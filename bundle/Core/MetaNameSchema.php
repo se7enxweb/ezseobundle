@@ -113,7 +113,7 @@ class MetaNameSchema extends NameSchemaService
     }
 
     // @param ContentType|null $contentType: @deprecated argument.
-    public function resolveMeta(Meta $meta, Content $content, ContentType $contentType = null): bool
+    public function resolveMeta(Meta $meta, Content $content, ?ContentType $contentType = null): bool
     {
         $languages = $this->configurationResolver->getParameter('languages');
 
