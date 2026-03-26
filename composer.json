@@ -1,15 +1,16 @@
 {
-    "name": "novactive/ezseobundle",
-    "description": "Novactive eZ SEO Bundle is an Ibexa Platform bundle for SEO simplications. metas, sitemaps, robots.txt, etc.",
+    "name": "se7enxweb/ezseobundle",
+    "description": "eZ SEO Bundle — se7enxweb fork of Novactive/NovaeZSEOBundle for eZ Platform 3.3 / Ibexa Platform.",
     "keywords": [
         "seo",
+        "ezplatform",
         "ibexa",
         "novactive",
         "metas",
         "robots.txt",
         "sitemap"
     ],
-    "homepage": "https://github.com/Novactive/NovaeZSEOBundle",
+    "homepage": "https://github.com/se7enxweb/ezseobundle",
     "type": "ibexa-bundle",
     "authors": [
         {
